@@ -8,7 +8,11 @@ from legal practice labs.
 
 | Platform | Room | Category | Difficulty | Link |
 | -------- | ---- | -------- | ---------- | ---- |
-|          |      |          |            |      |
+| Hack The Box | Meow | Linux/Telnet | Very Easy | [hackthebox/meow.md](hackthebox/meow.md) |
+| Hack The Box | Fawn | Linux/FTP | Very Easy | [hackthebox/fawn.md](hackthebox/fawn.md) |
+| Hack The Box | Dancing | Windows/SMB | Very Easy | [hackthebox/dancing.md](hackthebox/dancing.md) |
+| Hack The Box | Appointment | Web/SQL Injection | Easy | [hackthebox/appointment.md](hackthebox/appointment.md) |
+| Hack The Box | Sequel | Linux/Database | Easy | [hackthebox/sequel.md](hackthebox/sequel.md) |
 
 ## Structure
 
