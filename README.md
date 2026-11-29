@@ -13,6 +13,10 @@ from legal practice labs.
 | Hack The Box | Dancing | Windows/SMB | Very Easy | [hackthebox/dancing.md](hackthebox/dancing.md) |
 | Hack The Box | Appointment | Web/SQL Injection | Easy | [hackthebox/appointment.md](hackthebox/appointment.md) |
 | Hack The Box | Sequel | Linux/Database | Easy | [hackthebox/sequel.md](hackthebox/sequel.md) |
+| Hack The Box | Redeemer | Database (Redis) | Very Easy | [hackthebox/redeemer.md](hackthebox/redeemer.md) |
+| Hack The Box | Crocodile | FTP + Web | Very Easy | [hackthebox/crocodile.md](hackthebox/crocodile.md) |
+| Hack The Box | Responder | Web (RFI) + Windows (NTLM) | Very Easy | [hackthebox/responder.md](hackthebox/responder.md) |
+| Hack The Box | Three | Web + Cloud (AWS S3) | Very Easy | [hackthebox/three.md](hackthebox/three.md) |
 
 ## Structure
 
