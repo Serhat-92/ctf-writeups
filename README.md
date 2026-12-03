@@ -17,6 +17,10 @@ from legal practice labs.
 | Hack The Box | Crocodile | FTP + Web | Very Easy | [hackthebox/crocodile.md](hackthebox/crocodile.md) |
 | Hack The Box | Responder | Web (RFI) + Windows (NTLM) | Very Easy | [hackthebox/responder.md](hackthebox/responder.md) |
 | Hack The Box | Three | Web + Cloud (AWS S3) | Very Easy | [hackthebox/three.md](hackthebox/three.md) |
+| Hack The Box | Vaccine | Web (SQLi) + File Upload | Very Easy | [hackthebox/vaccine.md](hackthebox/vaccine.md) |
+| Hack The Box | Oopsie | Web + Linux Privilege Escalation | Very Easy | [hackthebox/oopsie.md](hackthebox/oopsie.md) |
+| Hack The Box | Archetype | Windows (MSSQL) | Very Easy | [hackthebox/archetype.md](hackthebox/archetype.md) |
+| Hack The Box | Unified | Web (Log4Shell) | Very Easy | [hackthebox/unified.md](hackthebox/unified.md) |
 
 ## Structure
 
